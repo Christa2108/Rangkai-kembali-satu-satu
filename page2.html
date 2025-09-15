@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rangkai Kembali satu-satu</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap JS (butuh untuk komponen interaktif seperti modal, navbar, dll) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!--Google font untuk halaman pembuka-->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="page2" class="screen active">
+        <header>
+            <h2 class="font-opening">Kenangan Kita❤️</h2>
+            <nav>
+                <ul class="menu">
+                    <li><a href="index.html?show=page1" class="menu-link">Maaf</a></li>
+                    <li><a href="page2.html" class="menu-link active" data-target="page2">Kenangan Kita</a></li>
+                    <li><a href="page3.html" class="menu-link">Janjiku</a></li>
+                    <li><a href="page4.html" class="menu-link">Lembaran Baru</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <div class="photo-gallery">
+                <div class="photo-frame">
+
+                    <!-- foto pakai folder biasa
+                    <img src="slide2/slide2-1.jpg" alt="Foto A" /> -->
+
+                    <!--foto pakai folder cloudinary-->
+                    <img src="https://res.cloudinary.com/dzmi1ogym/image/upload/v1757970784/slide2-1_nh1hg2.jpg" alt="Foto A" />
+
+                    <button class="popup-btn" data-msg="Ini pertama kali kita photoboth sayang, waktu itu kita harus muter-muter dulu
+                    buat nyari tempat photobothnya dan harus ngantri lama, tapi mau muter-muter atau ngantri lama sekalipun aku ga akan
+                    pernah merasa cape karena aku menjalaninya sama kamu, bahkan aku semangat banget, hehehe..">Pesan Buat Kamu Sayang</button>
+                </div>
+                <div class="photo-frame">
+
+                    <!-- foto pakai folder biasa
+                    <img src="slide2/slide2-2.jpg" alt="Foto B" /> -->
+
+                    <!--foto pakai folder cloudinary-->
+                    <img src="https://res.cloudinary.com/dzmi1ogym/image/upload/v1757970786/slide2-2_fzdqli.jpg" alt="Foto B" />
+
+                    <button class="popup-btn" data-msg="Nah kalau ini sayang, salah satu momen dari sekian banyaknya momen dimana setiap aku pulang kerja kita sering ketemu. 
+                    Kalau kamu tanya capek atau nggak balik kerja langsung ketemuan? jujur nggak capek sayang, karena capeknya hilang pas aku udah liat kamu. Terimakasih ya
+                    udah selalu jadi salah satu alasanku untuk semangat dan terus kuat mau secapek apapun kondisiku.">Ada Lagi Disini Sayang</button>
+                </div>
+                <div class="photo-frame">
+
+                    <!-- foto pakai folder biasa
+                    <img src="slide2/slide2-3.jpg" alt="Foto C" /> -->
+
+                    <!--foto pakai folder cloudinary-->
+                    <img src="https://res.cloudinary.com/dzmi1ogym/image/upload/v1757970783/slide2-3_injfxs.jpg" alt="Foto C" />
+
+                    <button class="popup-btn" data-msg="Nah kalau yang ini kayaknya momen kedua kalinya kita ke tunjungan, iya gak sih sayang? coba kamu inget-inget soalnya aku lupa, hehehehe. Sebenarnya banyak foto lagi
+                    yang pingin aku masukin sayang, tapi nanti panjang banget kamu baca pesannya satu-satu, wkwk. Nanti aku bikin website lagi yang lebih bagus buat nyimpan semua kenangan kita ya sayang.">Dan Ada Lagi Disini, hehe..</button>
+                </div>
+            </div>
+
+            <div id="popup-message" class="popup-message">
+                <p id="popup-text"></p>
+                <button id="close-popup">Close-Nya Disini Sayang</button>
+            </div>
+        </main>
+
+        <footer>
+            <button class="nav-arrow" id="prev-page2" title="Halaman Sebelumnya">&larr;</button>
+            <button class="nav-arrow" id="next-page2" title="Halaman Berikutnya">&rarr;</button>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

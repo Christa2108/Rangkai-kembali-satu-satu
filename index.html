@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rangkai Kembali satu-satu</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap JS (butuh untuk komponen interaktif seperti modal, navbar, dll) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!--Google font untuk halaman pembuka-->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Pacifico&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+    <!-- Halaman Pembuka -->
+    <div id="welcome-screen" class="screen active">
+        <h1>Hallo Angelica Anatasia</h1>
+        <p>Untuk bisa lanjut ke slide selanjutnya, kamu harus jawab pertanyaan dulu ya!!</p>
+        <p>Tanggal berapa pertama kali kita ketemu dan ngobrol bareng?</p>
+        <input type="text" id="answer-input" placeholder="Jawab di sini sayang..." />
+        <button id="answer-btn" class="btn-oval">Masuk</button>
+        <p id="answer-feedback" class="feedback"></p>
+    </div>
+
+    <!-- Halaman Pertama -->
+    <div id="page1" class="screen">
+        <header>
+            <h2 class="font-opening">Dear Angelica Anatasia❤️</h2>
+            <nav>
+                <ul class="menu">
+                    <li><a href="index.html?show=page1" class="menu-link active" data-target="page1">Maaf</a></li>
+                    <li><a href="page2.html" class="menu-link">Kenangan Kita</a></li>
+                    <li><a href="page3.html" class="menu-link">Janjiku</a></li>
+                    <li><a href="page4.html" class="menu-link">Lembaran Baru</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <p class="apology-text">
+                Terimakasih sayang udah mau luangin waktu kamu untuk kita bisa bertemu...
+            </p>
+
+            <p class="apology-text">
+                Website sederhana ini aku buat semenjak kita memutuskan break. Website ini aku buat spesial untuk
+                kamu dan dengan website ini aku ingin menyampaikan isi hatiku ke kamu. Dan karena website ini untuk menyampaikan semua
+                isi hatiku, jadi jangan kaget ya kalau isi nya akan banyak banget.
+            </p>
+
+            <p class="apology-text">
+                Selama kita memutuskan untuk break, aku menyadari banyak hal yang selama ini aku tidak sadari sama sekali selama 
+                kita menjalani hubungan. Aku banyak merenungi setiap hal baik itu tentang diriku, kamu, dan tentang kita.
+                Dan pada akhirnya aku belajar banyak hal tentang bagaimana seharusnya kita menjalani hubungan yang baik dan benar 
+                dalam segala aspek.
+
+            </p>
+            <p class="apology-text">
+                Sayang, aku juga sadari kalau permasalahan yang kita hadapi saat ini salah satu penyebabnya berawal dari komunikasi kita yang
+                ternyata kurang baik. Dan hal itu yang membuat kita jadi sering salah paham bahkan bertengkar, dan membuat hati kita lama-kelamaan menjadi
+                lelah karena terlalu banyak hal yang tidak tersampaikan dengan baik. Contoh dari salah satu nya adalah, kamu ternyata 
+                selama ini banyak menahan hal-hal yang tidak mengenakkan di hati kamu tentang aku padahal seharusnya kamu menyampaikan
+                apa yang kamu rasakan ke aku supaya kita bisa mencari solusinya bersama. 
+            </p>
+            <p class="apology-text">
+                Akan tetapi sayang, aku tidak bisa dan bahkan tidak mau menyalahkan kamu sedikitpun tentang mengapa kamu tidak mau langsung 
+                berterus terang dan jujur tentang semua hal yang kamu rasakan dihati kamu ke aku. Karena pada dasarnya semua itu ada penyebabnya, 
+                selain dari yang kamu ceritakan ke aku kenapa kamu tidak bisa langsung jujur tentang apa yang kamu rasakan, hal itu bisa juga
+                terjadi karena mungkin aku yang belum bisa jadi rumah yang baik untuk kamu bisa ungkapkan semua yang kamu rasakan dihati kamu
+                dengan perasaan yang nyaman dan aman tanpa merasa terpaksa ataupun tertekan.
+            </p>
+            <p class="apology-text">
+                Sayang, aku minta maaf untuk semua yang terjadi saat ini, aku minta maaf kalau ternyata banyak hal dari diriku yang selama ini buat kamu merasa tidak nyaman
+                dan membuat hati dan pikiran kamu lelah. Aku minta maaf kalau ternyata selama ini aku sebagai pacar kamu masih sering tidak mengerti tentang perasaan kamu
+                dan apa yang sedang kamu rasakan. Aku minta maaf kalau aku belum bisa jadi rumah yang baik dan nyaman untuk kamu bisa ungkapin semuanya 
+                ke aku tanpa harus ragu dan menahan. Aku benar-benar sadari semua kesalahanku dan sekali lagi aku benar-benar minta maaf untuk semua
+                yang terjadi Sayang.
+            </p>
+            <p class="apology-text">
+                Sebelum lanjut untuk bahas hal berikutnya, aku mau kita sama-sama mengingat momen kita bersama. Kamu bisa
+                lihat dan klik fotonya sayang.
+            </p>
+
+            <div class="photo-gallery">
+                <div class="photo-frame">
+                    <!--Foto pakai folder biasa-->
+                    <!-- <img src="slide1/slide1-1.jpg" alt="Foto kenangan pertama kita berdua" /> -->
+
+                    <!--Foto pakai folder cloudinary-->
+                    <img src="https://res.cloudinary.com/dzmi1ogym/image/upload/v1757970739/slide1-1_i6g8ls.jpg" alt="Foto kenangan pertama kita berdua" />
+                    <button class="secret-btn" data-msg="Foto ini adalah moment pertama kali kita video call sayang, aku ingat banget moment spesial ini, karena ini juga 
+                    pertama kali kita ldr 4 hari karena waktu itu aku harus pulang ke Batu, wkwk">Klik Ini Sayang</button>
+                </div>
+                <div class="photo-frame">
+                    <!--Foto pakai folder biasa-->
+                    <!-- <img src="slide1/slide1-2.jpg" alt="Foto ulang tahun yang penuh kebahagiaan" /> -->
+
+                    <!--Foto pakai folder cloudinary-->
+                    <img src="https://res.cloudinary.com/dzmi1ogym/image/upload/v1757970745/slide1-2_nekkev.jpg" alt="Foto ulang tahun yang penuh kebahagiaan" />
+                    <button class="secret-btn" data-msg="Kalau foto ini foto yang bagi aku paling aku ingat, kenapa? karena ini moment pertama kali kita ibadah bareng ke Gereja,
+                    dan menariknya lagi kamu adalah orang pertama yang temenin aku ibadah di Bethany, Thank You ya... ">Klik Lagi Sayang</button>
+                </div>
+                <div class="photo-frame">
+                    <!--Foto pakai folder biasa-->
+                    <!-- <img src="slide1/slide1-3.jpg" alt="Foto keluarga bahagia" /> -->
+                    
+                    <!--Foto pakai folder cloudinary-->
+                    <img src="https://res.cloudinary.com/dzmi1ogym/image/upload/v1757970743/slide1-3_xvz6pq.jpg" alt="Foto keluarga bahagia" />
+                    <button class="secret-btn" data-msg="Nah ini adalah foto yang bikin aku bahagia dan semangat banget, kamu tahu karena apa? karena ini
+                    pertama kali kamu kirimin aku pap dan saat itu jujur aku salting dan bahagia banget, hehehehehe.....">Klik Lagi-lagi sayang</button>
+                </div>
+            </div>
+
+            <div id="secret-message" class="secret-message">
+                <div class="heart-animation" id="heart-animation"></div>
+                <p id="secret-text"></p>
+                <button id="close-secret">Close-Nya Disini Sayang</button>
+            </div>
+        </main>
+
+        <footer>
+            <button class="nav-arrow" id="next-page1" title="Lanjut ke Halaman 2">&rarr;</button>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
